@@ -17,3 +17,6 @@ Estate-Agent-Map-Page/
 ├─ index.html            # Landing page.
 └─ style.css             # Page styling.
 ```
+
+## Installation
+The project files can be downloaded as-is, and the website can be launched by opening index.html in a web browser.
