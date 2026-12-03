@@ -11,10 +11,8 @@ A preview of what this project looks like when deployed can be viewed on Vercel 
 ## Project Structure
 ```
 Estate-Agent-Map-Page/
-└─Project-Photos         # Screenshots of the project deployment on Vercel for easy reference
-├    └─ Reference_Image.png
-└─images/                #Directory of images used on the page
-├    └─ houselogo.png
+└─Project-Photos/         # Screenshots of the project deployment on Vercel for easy reference.
+└─images/                #Directory of images used on the page.
 ├─ README.md
 ├─ index.html            # Landing page.
 └─ style.css             # Page styling.
